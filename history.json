@@ -908,8 +908,8 @@
     "pick_type": "under25",
     "pick_label": "Moins de 2,5 buts",
     "probability": 95.3,
-    "result": "pending",
-    "final_score": null
+    "result": "win",
+    "final_score": "1-0"
   },
   {
     "match_id": 565864,
@@ -932,8 +932,8 @@
     "pick_type": "over25",
     "pick_label": "Plus de 2,5 buts",
     "probability": 89.6,
-    "result": "pending",
-    "final_score": null
+    "result": "loss",
+    "final_score": "1-1"
   },
   {
     "match_id": 558826,
@@ -956,8 +956,8 @@
     "pick_type": "home",
     "pick_label": "SV Werder Bremen gagne",
     "probability": 89.8,
-    "result": "pending",
-    "final_score": null
+    "result": "loss",
+    "final_score": "3-3"
   },
   {
     "match_id": 565874,
@@ -968,8 +968,8 @@
     "pick_type": "away",
     "pick_label": "FC Bayern München gagne",
     "probability": 88.4,
-    "result": "pending",
-    "final_score": null
+    "result": "loss",
+    "final_score": "0-0"
   },
   {
     "match_id": 575409,
@@ -1028,6 +1028,42 @@
     "pick_type": "over25",
     "pick_label": "Plus de 2,5 buts",
     "probability": 95.4,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 560659,
+    "competition": "Premier League",
+    "date": "2026-11-29",
+    "home": "Brighton & Hove Albion FC",
+    "away": "Newcastle United FC",
+    "pick_type": "home",
+    "pick_label": "Brighton & Hove Albion FC gagne",
+    "probability": 90.1,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 565882,
+    "competition": "Bundesliga",
+    "date": "2026-12-04",
+    "home": "FC Bayern München",
+    "away": "SC Paderborn 07",
+    "pick_type": "home",
+    "pick_label": "FC Bayern München gagne",
+    "probability": 90.0,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 558512,
+    "competition": "Serie A",
+    "date": "2026-11-29",
+    "home": "AS Roma",
+    "away": "AC Monza",
+    "pick_type": "over25",
+    "pick_label": "Plus de 2,5 buts",
+    "probability": 89.1,
     "result": "pending",
     "final_score": null
   }
