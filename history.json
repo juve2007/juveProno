@@ -944,8 +944,8 @@
     "pick_type": "over25",
     "pick_label": "Plus de 2,5 buts",
     "probability": 89.3,
-    "result": "pending",
-    "final_score": null
+    "result": "win",
+    "final_score": "4-0"
   },
   {
     "match_id": 565869,
@@ -1040,8 +1040,8 @@
     "pick_type": "home",
     "pick_label": "Brighton & Hove Albion FC gagne",
     "probability": 90.1,
-    "result": "pending",
-    "final_score": null
+    "result": "loss",
+    "final_score": "0-1"
   },
   {
     "match_id": 565882,
@@ -1064,6 +1064,42 @@
     "pick_type": "over25",
     "pick_label": "Plus de 2,5 buts",
     "probability": 89.1,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 558816,
+    "competition": "Eredivisie",
+    "date": "2026-12-05",
+    "home": "Willem II Tilburg",
+    "away": "Feyenoord Rotterdam",
+    "pick_type": "away",
+    "pick_label": "Feyenoord Rotterdam gagne",
+    "probability": 93.9,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 560665,
+    "competition": "Premier League",
+    "date": "2026-12-02",
+    "home": "Chelsea FC",
+    "away": "Crystal Palace FC",
+    "pick_type": "over25",
+    "pick_label": "Plus de 2,5 buts",
+    "probability": 93.3,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 565877,
+    "competition": "Bundesliga",
+    "date": "2026-12-05",
+    "home": "Bayer 04 Leverkusen",
+    "away": "Borussia Mönchengladbach",
+    "pick_type": "over25",
+    "pick_label": "Plus de 2,5 buts",
+    "probability": 92.2,
     "result": "pending",
     "final_score": null
   }
