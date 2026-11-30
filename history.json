@@ -1064,8 +1064,8 @@
     "pick_type": "over25",
     "pick_label": "Plus de 2,5 buts",
     "probability": 89.1,
-    "result": "pending",
-    "final_score": null
+    "result": "win",
+    "final_score": "4-0"
   },
   {
     "match_id": 558816,
@@ -1100,6 +1100,18 @@
     "pick_type": "over25",
     "pick_label": "Plus de 2,5 buts",
     "probability": 92.2,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 565879,
+    "competition": "Bundesliga",
+    "date": "2026-12-05",
+    "home": "RB Leipzig",
+    "away": "1. FSV Mainz 05",
+    "pick_type": "over25",
+    "pick_label": "Plus de 2,5 buts",
+    "probability": 93.4,
     "result": "pending",
     "final_score": null
   }
