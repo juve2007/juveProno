@@ -1052,8 +1052,8 @@
     "pick_type": "home",
     "pick_label": "FC Bayern München gagne",
     "probability": 90.0,
-    "result": "pending",
-    "final_score": null
+    "result": "win",
+    "final_score": "1-0"
   },
   {
     "match_id": 558512,
@@ -1100,8 +1100,8 @@
     "pick_type": "over25",
     "pick_label": "Plus de 2,5 buts",
     "probability": 92.2,
-    "result": "pending",
-    "final_score": null
+    "result": "loss",
+    "final_score": "0-1"
   },
   {
     "match_id": 565879,
@@ -1112,8 +1112,8 @@
     "pick_type": "over25",
     "pick_label": "Plus de 2,5 buts",
     "probability": 93.4,
-    "result": "pending",
-    "final_score": null
+    "result": "loss",
+    "final_score": "1-1"
   },
   {
     "match_id": 567369,
@@ -1124,6 +1124,18 @@
     "pick_type": "away",
     "pick_label": "Sport Lisboa e Benfica gagne",
     "probability": 91.9,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 558501,
+    "competition": "Serie A",
+    "date": "2026-12-05",
+    "home": "Frosinone Calcio",
+    "away": "FC Internazionale Milano",
+    "pick_type": "over25",
+    "pick_label": "Plus de 2,5 buts",
+    "probability": 90.4,
     "result": "pending",
     "final_score": null
   }
