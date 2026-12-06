@@ -1076,8 +1076,8 @@
     "pick_type": "away",
     "pick_label": "Feyenoord Rotterdam gagne",
     "probability": 93.9,
-    "result": "pending",
-    "final_score": null
+    "result": "loss",
+    "final_score": "1-0"
   },
   {
     "match_id": 560665,
@@ -1124,8 +1124,8 @@
     "pick_type": "away",
     "pick_label": "Sport Lisboa e Benfica gagne",
     "probability": 91.9,
-    "result": "pending",
-    "final_score": null
+    "result": "win",
+    "final_score": "0-4"
   },
   {
     "match_id": 558501,
@@ -1136,6 +1136,42 @@
     "pick_type": "over25",
     "pick_label": "Plus de 2,5 buts",
     "probability": 90.4,
+    "result": "win",
+    "final_score": "4-4"
+  },
+  {
+    "match_id": 564774,
+    "competition": "La Liga",
+    "date": "2026-12-06",
+    "home": "Getafe CF",
+    "away": "Valencia CF",
+    "pick_type": "under25",
+    "pick_label": "Moins de 2,5 buts",
+    "probability": 88.0,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 558803,
+    "competition": "Eredivisie",
+    "date": "2026-12-13",
+    "home": "FC Groningen",
+    "away": "Feyenoord Rotterdam",
+    "pick_type": "over25",
+    "pick_label": "Plus de 2,5 buts",
+    "probability": 87.4,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 575418,
+    "competition": "Ligue des Champions",
+    "date": "2026-12-08",
+    "home": "SSC Napoli",
+    "away": "Club Brugge KV",
+    "pick_type": "over25",
+    "pick_label": "Plus de 2,5 buts",
+    "probability": 85.7,
     "result": "pending",
     "final_score": null
   }
