@@ -1148,8 +1148,8 @@
     "pick_type": "under25",
     "pick_label": "Moins de 2,5 buts",
     "probability": 88.0,
-    "result": "pending",
-    "final_score": null
+    "result": "loss",
+    "final_score": "0-3"
   },
   {
     "match_id": 558803,
@@ -1172,6 +1172,18 @@
     "pick_type": "over25",
     "pick_label": "Plus de 2,5 buts",
     "probability": 85.7,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 564779,
+    "competition": "La Liga",
+    "date": "2026-12-12",
+    "home": "Málaga CF",
+    "away": "FC Barcelona",
+    "pick_type": "away",
+    "pick_label": "FC Barcelona gagne",
+    "probability": 96.1,
     "result": "pending",
     "final_score": null
   }
