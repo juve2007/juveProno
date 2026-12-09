@@ -1016,8 +1016,8 @@
     "pick_type": "home",
     "pick_label": "FC Bayern München gagne",
     "probability": 97.5,
-    "result": "pending",
-    "final_score": null
+    "result": "loss",
+    "final_score": "3-5"
   },
   {
     "match_id": 575415,
@@ -1028,8 +1028,8 @@
     "pick_type": "over25",
     "pick_label": "Plus de 2,5 buts",
     "probability": 95.4,
-    "result": "pending",
-    "final_score": null
+    "result": "win",
+    "final_score": "2-1"
   },
   {
     "match_id": 560659,
@@ -1172,8 +1172,8 @@
     "pick_type": "over25",
     "pick_label": "Plus de 2,5 buts",
     "probability": 85.7,
-    "result": "pending",
-    "final_score": null
+    "result": "win",
+    "final_score": "2-1"
   },
   {
     "match_id": 564779,
@@ -1184,6 +1184,42 @@
     "pick_type": "away",
     "pick_label": "FC Barcelona gagne",
     "probability": 96.1,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 575282,
+    "competition": "Ligue des Champions",
+    "date": "2027-01-19",
+    "home": "Real Madrid CF",
+    "away": "LASK Linz",
+    "pick_type": "over25",
+    "pick_label": "Plus de 2,5 buts",
+    "probability": 97.3,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 575292,
+    "competition": "Ligue des Champions",
+    "date": "2027-01-19",
+    "home": "FK Bodø/Glimt",
+    "away": "Club Atlético de Madrid",
+    "pick_type": "under25",
+    "pick_label": "Moins de 2,5 buts",
+    "probability": 94.2,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 575318,
+    "competition": "Ligue des Champions",
+    "date": "2027-01-19",
+    "home": "Galatasaray SK",
+    "away": "Feyenoord Rotterdam",
+    "pick_type": "over25",
+    "pick_label": "Plus de 2,5 buts",
+    "probability": 86.3,
     "result": "pending",
     "final_score": null
   }
