@@ -1222,5 +1222,17 @@
     "probability": 86.3,
     "result": "pending",
     "final_score": null
+  },
+  {
+    "match_id": 559601,
+    "competition": "Ligue 1",
+    "date": "2026-12-13",
+    "home": "FC Lorient",
+    "away": "Lille OSC",
+    "pick_type": "under25",
+    "pick_label": "Moins de 2,5 buts",
+    "probability": 90.7,
+    "result": "pending",
+    "final_score": null
   }
 ]
