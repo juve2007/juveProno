@@ -1184,8 +1184,8 @@
     "pick_type": "away",
     "pick_label": "FC Barcelona gagne",
     "probability": 96.1,
-    "result": "pending",
-    "final_score": null
+    "result": "win",
+    "final_score": "0-6"
   },
   {
     "match_id": 575282,
