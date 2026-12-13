@@ -1160,8 +1160,8 @@
     "pick_type": "over25",
     "pick_label": "Plus de 2,5 buts",
     "probability": 87.4,
-    "result": "pending",
-    "final_score": null
+    "result": "win",
+    "final_score": "6-5"
   },
   {
     "match_id": 575418,
@@ -1232,6 +1232,30 @@
     "pick_type": "under25",
     "pick_label": "Moins de 2,5 buts",
     "probability": 90.7,
+    "result": "win",
+    "final_score": "2-0"
+  },
+  {
+    "match_id": 558792,
+    "competition": "Eredivisie",
+    "date": "2026-12-20",
+    "home": "SC Cambuur-Leeuwarden",
+    "away": "FC Groningen",
+    "pick_type": "over25",
+    "pick_label": "Plus de 2,5 buts",
+    "probability": 92.4,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 567382,
+    "competition": "Primeira Liga",
+    "date": "2026-12-13",
+    "home": "FC Porto",
+    "away": "CF Estrela da Amadora",
+    "pick_type": "home",
+    "pick_label": "FC Porto gagne",
+    "probability": 87.2,
     "result": "pending",
     "final_score": null
   }
