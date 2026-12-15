@@ -1256,6 +1256,42 @@
     "pick_type": "home",
     "pick_label": "FC Porto gagne",
     "probability": 87.2,
+    "result": "win",
+    "final_score": "3-2"
+  },
+  {
+    "match_id": 564793,
+    "competition": "La Liga",
+    "date": "2026-12-19",
+    "home": "FC Barcelona",
+    "away": "Real Sociedad de Fútbol",
+    "pick_type": "over25",
+    "pick_label": "Plus de 2,5 buts",
+    "probability": 97.1,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 567383,
+    "competition": "Primeira Liga",
+    "date": "2026-12-21",
+    "home": "Rio Ave FC",
+    "away": "Sport Lisboa e Benfica",
+    "pick_type": "away",
+    "pick_label": "Sport Lisboa e Benfica gagne",
+    "probability": 92.5,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 560693,
+    "competition": "Premier League",
+    "date": "2026-12-20",
+    "home": "Brighton & Hove Albion FC",
+    "away": "Ipswich Town FC",
+    "pick_type": "home",
+    "pick_label": "Brighton & Hove Albion FC gagne",
+    "probability": 87.9,
     "result": "pending",
     "final_score": null
   }
