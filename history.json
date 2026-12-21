@@ -1244,8 +1244,8 @@
     "pick_type": "over25",
     "pick_label": "Plus de 2,5 buts",
     "probability": 92.4,
-    "result": "pending",
-    "final_score": null
+    "result": "win",
+    "final_score": "1-2"
   },
   {
     "match_id": 567382,
@@ -1292,6 +1292,42 @@
     "pick_type": "home",
     "pick_label": "Brighton & Hove Albion FC gagne",
     "probability": 87.9,
+    "result": "win",
+    "final_score": "4-0"
+  },
+  {
+    "match_id": 558476,
+    "competition": "Serie A",
+    "date": "2027-01-03",
+    "home": "FC Internazionale Milano",
+    "away": "US Sassuolo Calcio",
+    "pick_type": "over25",
+    "pick_label": "Plus de 2,5 buts",
+    "probability": 92.7,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 558471,
+    "competition": "Serie A",
+    "date": "2027-01-02",
+    "home": "AS Roma",
+    "away": "Frosinone Calcio",
+    "pick_type": "over25",
+    "pick_label": "Plus de 2,5 buts",
+    "probability": 91.4,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 558789,
+    "competition": "Eredivisie",
+    "date": "2027-01-09",
+    "home": "Willem II Tilburg",
+    "away": "AFC Ajax",
+    "pick_type": "away",
+    "pick_label": "AFC Ajax gagne",
+    "probability": 90.3,
     "result": "pending",
     "final_score": null
   }
