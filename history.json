@@ -1280,8 +1280,8 @@
     "pick_type": "away",
     "pick_label": "Sport Lisboa e Benfica gagne",
     "probability": 92.5,
-    "result": "pending",
-    "final_score": null
+    "result": "win",
+    "final_score": "2-5"
   },
   {
     "match_id": 560693,
@@ -1328,6 +1328,18 @@
     "pick_type": "away",
     "pick_label": "AFC Ajax gagne",
     "probability": 90.3,
+    "result": "pending",
+    "final_score": null
+  },
+  {
+    "match_id": 564798,
+    "competition": "La Liga",
+    "date": "2027-01-03",
+    "home": "Real Madrid CF",
+    "away": "Getafe CF",
+    "pick_type": "home",
+    "pick_label": "Real Madrid CF gagne",
+    "probability": 87.4,
     "result": "pending",
     "final_score": null
   }
